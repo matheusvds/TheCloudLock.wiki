@@ -50,11 +50,11 @@ To design the app like that, some points were kept in mind:
 ### Initial
 It looks good, but it has some complex behaviour we may not have time to implement.
 
-![initial](/Users/matheus/Documents/images/initial.jpg)
+![initial](images/initial.jpg)
 
 ### Final
 It is simple and easy, but not so much *native*. The final result looks more like this, but it's not exactly like it.
-![final](/Users/matheus/Documents/images/final.jpg)
+![final](images/final.jpg)
 
 
 
